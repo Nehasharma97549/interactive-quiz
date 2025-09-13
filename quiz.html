@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz</title>
+  <link rel="stylesheet" href="quiz.css" />
+</head>
+<body>
+  <!-- 🔝 Navbar -->
+  <header class="navbar">
+    <div class="logo">QuizApp</div>
+  </header>
+
+  <!-- 🎯 Quiz Container -->
+  <main class="quiz-container">
+    <!-- 🔙 Back Button inside box -->
+    <a href="index.html" class="back-btn">← Back</a>
+
+    <div id="quizBox">
+      <div id="question-counter">Question 1 of 10</div>
+      <h2 id="questionText">Loading question...</h2>
+      <div id="options"></div>
+      <button id="nextBtn">Next</button>
+    </div>
+  </main>
+
+  <script src="quiz.js"></script>
+</body>
+</html>

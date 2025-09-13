@@ -1,0 +1,198 @@
+/* 🌌 Full screen background */
+.home-screen {
+  width: 100vw;
+  height: 100vh;
+  background: url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1470&q=80")
+    no-repeat center center;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  padding: 0;
+  margin: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 🔝 Navbar */
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background-color: rgba(0, 0, 0, 0.4);
+  flex-wrap: wrap;
+  box-sizing: border-box;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffd32a;
+}
+
+.navbar a {
+  color: #f1f1f1;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.navbar a:hover {
+  color: #ffd32a;
+}
+
+.navbar a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background-color: #ffd32a;
+  transition: width 0.3s ease-in-out;
+}
+
+.navbar a:hover::after {
+  width: 100%;
+}
+
+/* 👑 Hero Section */
+.hero-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 80px;
+  text-align: center;
+}
+
+/* 🟡 Heading */
+.hero-title {
+  font-size: 52px;
+  font-weight: 800;
+  margin-bottom: 15px;
+  color: #ffeaa7;
+  text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.6);
+}
+
+/* 💬 Subtext */
+.hero-subtitle {
+  font-size: 20px;
+  max-width: 600px;
+  color: #dff9fb;
+  font-weight: 600;
+  line-height: 1.6;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+  margin-bottom: 30px;
+}
+
+.hero-subtitle strong {
+  color: #ffd32a;
+  font-weight: 700;
+}
+
+/* ✅ Start Button */
+.hero-content button {
+  padding: 12px 24px;
+  font-size: 16px;
+  background-color: #ffd32a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 0 auto;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.hero-content button:hover {
+  background-color: #ffeaa7;
+}
+
+/* 📱 Responsive Styles */
+@media (max-width: 992px) {
+  .navbar {
+    padding: 15px 30px;
+  }
+
+  .navbar ul {
+    gap: 20px;
+  }
+
+  .hero-title {
+    font-size: 42px;
+  }
+
+  .hero-subtitle {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 12px;
+    padding: 15px 20px;
+  }
+
+  .navbar ul {
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .hero-content {
+    padding-top: 60px;
+  }
+
+  .hero-title {
+    font-size: 34px;
+  }
+
+  .hero-subtitle {
+    font-size: 15px;
+  }
+
+  .hero-content button {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo {
+    font-size: 20px;
+  }
+
+  .hero-title {
+    font-size: 28px;
+  }
+
+  .hero-subtitle {
+    font-size: 14px;
+    max-width: 90%;
+  }
+
+  .navbar ul {
+    gap: 10px;
+  }
+
+  .hero-content button {
+    width: 80%;
+    font-size: 14px;
+    padding: 10px;
+  }
+}
